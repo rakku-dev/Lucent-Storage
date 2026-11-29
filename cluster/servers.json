@@ -1,0 +1,42 @@
+{
+  "v": 1,
+  "rev": 1795942744382,
+  "servers": [
+    {
+      "id": 1,
+      "name": "Server 1",
+      "url": "http://37.114.55.102:3533",
+      "max": 50,
+      "region": "Indonesia",
+      "runtime": "Node.js",
+      "on": true
+    },
+    {
+      "id": 2,
+      "name": "Server 2",
+      "url": "http://163.52.135.130:2614",
+      "max": 50,
+      "region": "Indonesia",
+      "runtime": "Node.js",
+      "on": true
+    },
+    {
+      "id": 3,
+      "name": "Server 3",
+      "url": "http://163.52.135.119:3733",
+      "max": 50,
+      "region": "Indonesia",
+      "runtime": "Node.js",
+      "on": true
+    },
+    {
+      "id": 4,
+      "name": "Server 4",
+      "url": "http://163.52.135.154:3099",
+      "max": 50,
+      "region": "Indonesia",
+      "runtime": "Node.js",
+      "on": true
+    }
+  ]
+}
