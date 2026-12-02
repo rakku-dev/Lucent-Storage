@@ -1,6 +1,6 @@
 {
   "v": 1,
-  "rev": 1796234033034,
+  "rev": 1796234093405,
   "servers": [
     {
       "id": 1,
@@ -40,7 +40,7 @@
     },
     {
       "id": 5,
-      "name": "Server 5",
+      "name": "Alternatif",
       "url": "http://168.144.46.238:3000",
       "max": 50,
       "region": "Indonesia",
