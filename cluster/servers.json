@@ -1,6 +1,6 @@
 {
   "v": 1,
-  "rev": 1796324960028,
+  "rev": 1796325319013,
   "servers": [
     {
       "id": 1,
@@ -33,7 +33,7 @@
       "id": 4,
       "name": "Server Debug",
       "url": "http://157.230.47.146:3000",
-      "max": 50,
+      "max": 100,
       "region": "Indonesia",
       "runtime": "Node.js",
       "on": true
