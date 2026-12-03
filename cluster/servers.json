@@ -1,6 +1,6 @@
 {
   "v": 1,
-  "rev": 1796324935431,
+  "rev": 1796324960028,
   "servers": [
     {
       "id": 1,
@@ -31,7 +31,7 @@
     },
     {
       "id": 4,
-      "name": "Server 4",
+      "name": "Server Debug",
       "url": "http://157.230.47.146:3000",
       "max": 50,
       "region": "Indonesia",
