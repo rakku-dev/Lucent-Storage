@@ -1,12 +1,12 @@
 {
   "v": 1,
-  "rev": 1798546412941,
+  "rev": 1798546420717,
   "servers": [
     {
       "id": 1,
       "name": "Server 1",
       "url": "http://37.114.55.102:3533",
-      "max": 150,
+      "max": 160,
       "region": "Indonesia",
       "runtime": "Node.js",
       "on": true
