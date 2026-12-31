@@ -1,6 +1,6 @@
 {
   "v": 1,
-  "rev": 1798748018959,
+  "rev": 1798748043805,
   "servers": [
     {
       "id": 1,
@@ -13,7 +13,7 @@
     },
     {
       "id": 2,
-      "name": "Server 2",
+      "name": "Server Debug",
       "url": "http://163.52.135.119:3354",
       "max": 30,
       "region": "Indonesia",
