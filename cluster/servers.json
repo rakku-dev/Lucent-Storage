@@ -1,6 +1,6 @@
 {
   "v": 1,
-  "rev": 1798742897028,
+  "rev": 1798743033598,
   "servers": [
     {
       "id": 1,
@@ -13,7 +13,7 @@
     },
     {
       "id": 4,
-      "name": "Server 4",
+      "name": "Server 2",
       "url": "http://191.222.35.159:3000",
       "max": 300,
       "region": "Indonesia",
