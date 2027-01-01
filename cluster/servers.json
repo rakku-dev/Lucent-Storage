@@ -1,6 +1,6 @@
 {
   "v": 1,
-  "rev": 1798786552264,
+  "rev": 1798787075404,
   "servers": [
     {
       "id": 1,
@@ -24,7 +24,7 @@
       "id": 4,
       "name": "Server 2",
       "url": "http://191.222.35.159:3000",
-      "max": 320,
+      "max": 300,
       "region": "Indonesia",
       "runtime": "Node.js",
       "on": true
